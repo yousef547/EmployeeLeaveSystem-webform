@@ -1,0 +1,39 @@
+.employee-leave-page .card {
+    border: none;
+}
+
+.employee-leave-page .calendar-control {
+    display: none;
+}
+
+.employee-leave-page .card-title {
+    font-size: 1.6rem;
+}
+
+.employee-leave-page .calendar-container {
+    position: relative;
+}
+
+.employee-leave-page .calendar-control {
+    width: 100%;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.06);
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-top: 0.5rem;
+}
+
+.employee-leave-page .table thead th {
+    vertical-align: middle;
+}
+
+.employee-leave-page .modal-body {
+    padding: 1.5rem;
+}
+
+.employee-leave-page .btn-outline-secondary {
+    min-width: 110px;
+}
+
+.employee-leave-page .form-label {
+    font-weight: 600;
+}
